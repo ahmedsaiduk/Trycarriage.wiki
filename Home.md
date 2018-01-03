@@ -1,0 +1,1 @@
+Check the PostMan file for applying get and post requests.
